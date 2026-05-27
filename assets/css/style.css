@@ -1,0 +1,23 @@
+body {
+    background: #f4f6f9;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+.table {
+    background: white;
+}
+
+.hero {
+    background: linear-gradient(135deg, #111827, #374151);
+    color: white;
+    padding: 70px 30px;
+    border-radius: 20px;
+}
